@@ -3,7 +3,7 @@
 A real-time trading terminal built with plain JavaScript. It streams simulated prices, lets you place mock buy and sell orders, and reacts to a live news wire.
 
 ## Live Demo
-Not deployed yet
+https://tradestream-hb.netlify.app
 
 ## Screenshot
 ![TradeStream screenshot](screenshot.png)
